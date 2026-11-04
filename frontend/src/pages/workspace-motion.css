@@ -1,0 +1,171 @@
+/* A shared motion language for the learning workspace, not the public landing. */
+.sign-course-workspace .learning-welcome {
+  margin-bottom: 28px;
+}
+.learning-welcome p {
+  max-width: 68ch;
+}
+.sign-workspace
+  :is(
+    .sign-level-card,
+    .sign-exercise-card,
+    .activity-entry-links > a,
+    .activity-scenario,
+    .sign-word-card
+  ) {
+  transition:
+    transform 240ms cubic-bezier(0.2, 0.75, 0.25, 1),
+    box-shadow 240ms ease,
+    border-color 200ms ease;
+  background-clip: padding-box;
+  will-change: auto;
+}
+.sign-workspace .sign-level-card {
+  position: relative;
+  border-radius: 24px;
+}
+.sign-level-card:nth-child(3n + 1) {
+  --level-tint: #9fc9de;
+}
+.sign-level-card:nth-child(3n + 2) {
+  --level-tint: #e6bc79;
+}
+.sign-level-card:nth-child(3n) {
+  --level-tint: #a6cbb4;
+}
+:root[data-theme="light"] .sign-level-card:nth-child(3n + 1) {
+  --level-tint: #557e8b;
+}
+:root[data-theme="light"] .sign-level-card:nth-child(3n + 2) {
+  --level-tint: #9b7139;
+}
+:root[data-theme="light"] .sign-level-card:nth-child(3n) {
+  --level-tint: #527d63;
+}
+.sign-workspace .sign-level-body {
+  border-top: 2px solid var(--level-tint);
+  margin-top: 12px;
+  padding-top: 16px;
+}
+.sign-workspace .sign-level-body small {
+  color: var(--level-tint);
+}
+.sign-workspace .sign-level-link {
+  padding-top: 16px;
+}
+.sign-workspace :is(.sign-level-link, .activity-entry-links > a) > svg {
+  transition: transform 220ms ease;
+}
+.sign-workspace .activity-scenario-cover img {
+  transition: transform 350ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .sign-workspace
+    :is(
+      .sign-level-card,
+      .sign-exercise-card,
+      .activity-scenario,
+      .sign-word-card
+    ):hover {
+    transform: perspective(1100px) translateY(-6px) rotateX(1deg);
+    box-shadow: 0 18px 36px #0002;
+    border-color: var(--sw-muted);
+  }
+  .sign-workspace .activity-entry-links > a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px #0002;
+    border-color: var(--sw-muted);
+  }
+  .sign-workspace
+    :is(.sign-level-card, .sign-exercise-card):hover
+    .sign-level-link
+    > svg,
+  .sign-workspace .activity-entry-links > a:hover > svg:last-child {
+    transform: translateX(5px);
+  }
+  .sign-workspace .activity-scenario:hover img {
+    transform: scale(1.045);
+  }
+}
+.sign-workspace
+  :is(
+    .sign-level-card,
+    .sign-exercise-card,
+    .activity-entry-links > a,
+    .activity-scenario,
+    .sign-word-card
+  ):focus-visible {
+  outline: 3px solid var(--sw-muted);
+  outline-offset: 4px;
+}
+.sign-workspace
+  :is(
+    .sign-level-card,
+    .sign-exercise-card,
+    .activity-entry-links > a,
+    .activity-scenario,
+    .sign-word-card
+  ):active {
+  transform: scale(0.985);
+  transition-duration: 90ms;
+}
+.sign-workspace .activity-options label {
+  transition:
+    border-color 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+.sign-workspace .activity-options label.selected {
+  background: color-mix(in srgb, var(--sw-ink) 8%, var(--sw-soft));
+}
+.sign-workspace .dialogue-steps li {
+  transition:
+    border-color 220ms ease,
+    color 220ms ease;
+}
+.sign-workspace .dialogue-steps li > span {
+  transition:
+    background 220ms ease,
+    color 220ms ease,
+    transform 220ms ease;
+}
+.sign-workspace .dialogue-steps [aria-current="step"] > span {
+  transform: scale(1.07);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sign-workspace
+    :is(
+      .sign-level-card,
+      .sign-exercise-card,
+      .activity-entry-links > a,
+      .activity-scenario,
+      .sign-word-card,
+      .sign-level-cover img,
+      .activity-scenario-cover img,
+      .activity-options label,
+      .dialogue-steps li,
+      .dialogue-steps li > span,
+      .sign-level-link > svg
+    ),
+  .activity-entry-links > a > svg {
+    transition: none !important;
+  }
+  .sign-workspace
+    :is(
+      .sign-level-card,
+      .sign-exercise-card,
+      .activity-entry-links > a,
+      .activity-scenario,
+      .sign-word-card
+    ):is(:hover, :active),
+  .sign-workspace :is(.sign-level-card, .activity-scenario):hover img {
+    transform: none !important;
+  }
+  .sign-workspace .activity-entry-links > a:hover > svg:last-child,
+  .sign-workspace
+    :is(.sign-level-card, .sign-exercise-card):hover
+    .sign-level-link
+    > svg {
+    transform: none;
+  }
+}

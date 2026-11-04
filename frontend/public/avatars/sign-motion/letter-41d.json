@@ -1,0 +1,462 @@
+{
+  "id": "letter-41d",
+  "label": "Н",
+  "url": "/avatars/sign-motion/letter-41d.glb",
+  "duration": 3.1333333333333333,
+  "source": "https://github.com/ai-forever/bukva",
+  "reference": "/research/rsl/alphabet/041d.mp4",
+  "handCoverage": {
+    "Left": 1.0,
+    "Right": 0.0
+  },
+  "maxGapFrames": {
+    "Left": 0,
+    "Right": 33
+  },
+  "poseCoverage": 1.0,
+  "maxJointStepDegrees": 7.908073275763511,
+  "review": "experimental-unreviewed",
+  "method": "Constrained whole-finger chain fitting on Mixamo-calibrated joint axes, monotone captured palm trajectories, final coordinated elbow IK, workshop hand priors and anatomical-parameter finger curves; no translation training",
+  "motionVersion": 9,
+  "handMechanics": "workshop-parameter-curves-v1",
+  "legacyWristDriftMeters": 0.10847558839389453,
+  "timing": "whole-pose retiming at 240 degrees/second; no independent joint slowdown",
+  "peakStep": {
+    "bone": "mixamorig:LeftForeArm",
+    "frame": 73,
+    "angle": 7.917477592476972
+  },
+  "leadIn": 0.8596375891003981,
+  "leadOut": 1.121508940822658,
+  "maxHingeOffAxis": 1.4901161193847656e-08,
+  "meanFingerDirectionErrorDegrees": 8.902016360646865,
+  "sourceTimeline": [
+    [
+      0.0,
+      0
+    ],
+    [
+      0.033333,
+      0
+    ],
+    [
+      0.066667,
+      0
+    ],
+    [
+      0.100051,
+      0
+    ],
+    [
+      0.133663,
+      0
+    ],
+    [
+      0.167892,
+      0
+    ],
+    [
+      0.203442,
+      0
+    ],
+    [
+      0.241338,
+      0
+    ],
+    [
+      0.283315,
+      0
+    ],
+    [
+      0.330812,
+      0
+    ],
+    [
+      0.386965,
+      0
+    ],
+    [
+      0.444843,
+      0
+    ],
+    [
+      0.497023,
+      0
+    ],
+    [
+      0.543531,
+      0
+    ],
+    [
+      0.58499,
+      0
+    ],
+    [
+      0.622977,
+      0
+    ],
+    [
+      0.659004,
+      0
+    ],
+    [
+      0.694037,
+      0
+    ],
+    [
+      0.729242,
+      0
+    ],
+    [
+      0.765187,
+      0
+    ],
+    [
+      0.803851,
+      0
+    ],
+    [
+      0.843542,
+      0
+    ],
+    [
+      0.891323,
+      0.033333
+    ],
+    [
+      0.931392,
+      0.066667
+    ],
+    [
+      0.970635,
+      0.1
+    ],
+    [
+      1.007214,
+      0.133333
+    ],
+    [
+      1.042791,
+      0.166667
+    ],
+    [
+      1.07793,
+      0.2
+    ],
+    [
+      1.112813,
+      0.233333
+    ],
+    [
+      1.149229,
+      0.266667
+    ],
+    [
+      1.183959,
+      0.3
+    ],
+    [
+      1.218477,
+      0.333333
+    ],
+    [
+      1.252575,
+      0.366667
+    ],
+    [
+      1.286701,
+      0.4
+    ],
+    [
+      1.321373,
+      0.433333
+    ],
+    [
+      1.356278,
+      0.466667
+    ],
+    [
+      1.39338,
+      0.5
+    ],
+    [
+      1.428432,
+      0.533333
+    ],
+    [
+      1.463123,
+      0.566667
+    ],
+    [
+      1.497097,
+      0.6
+    ],
+    [
+      1.530952,
+      0.633333
+    ],
+    [
+      1.56498,
+      0.666667
+    ],
+    [
+      1.599656,
+      0.7
+    ],
+    [
+      1.635526,
+      0.733333
+    ],
+    [
+      1.673071,
+      0.766667
+    ],
+    [
+      1.712711,
+      0.8
+    ],
+    [
+      1.753905,
+      0.833333
+    ],
+    [
+      1.792329,
+      0.866667
+    ],
+    [
+      1.830433,
+      0.9
+    ],
+    [
+      1.868021,
+      0.933333
+    ],
+    [
+      1.90658,
+      0.966667
+    ],
+    [
+      1.944881,
+      1.0
+    ],
+    [
+      1.981171,
+      1.033333
+    ],
+    [
+      2.016486,
+      1.066667
+    ],
+    [
+      2.050815,
+      1.0667
+    ],
+    [
+      2.084659,
+      1.0667
+    ],
+    [
+      2.118354,
+      1.0667
+    ],
+    [
+      2.152382,
+      1.0667
+    ],
+    [
+      2.187304,
+      1.0667
+    ],
+    [
+      2.223924,
+      1.0667
+    ],
+    [
+      2.263157,
+      1.0667
+    ],
+    [
+      2.306041,
+      1.0667
+    ],
+    [
+      2.353471,
+      1.0667
+    ],
+    [
+      2.406517,
+      1.0667
+    ],
+    [
+      2.467241,
+      1.0667
+    ],
+    [
+      2.537616,
+      1.0667
+    ],
+    [
+      2.622029,
+      1.0667
+    ],
+    [
+      2.7179,
+      1.0667
+    ],
+    [
+      2.797265,
+      1.0667
+    ],
+    [
+      2.857136,
+      1.0667
+    ],
+    [
+      2.905888,
+      1.0667
+    ],
+    [
+      2.947602,
+      1.0667
+    ],
+    [
+      2.985453,
+      1.0667
+    ],
+    [
+      3.021501,
+      1.0667
+    ],
+    [
+      3.056417,
+      1.0667
+    ]
+  ],
+  "sourceWristFitErrorMeters": 2.6066386229598374e-07,
+  "bodyClearance": {
+    "method": "evaluated torso/head/shirt front-surface clearance; paired-hand depth offset and elbow IK",
+    "beforeMaxMeters": 0.0288580060005188,
+    "afterMaxMeters": 0,
+    "maxOffsetMeters": 0.03750121922492982,
+    "failedFrames": [],
+    "refinementPasses": 0,
+    "sourceFrameTimes": [
+      0.0,
+      0.033333,
+      0.066667,
+      0.100051,
+      0.133642,
+      0.167769,
+      0.203009,
+      0.240116,
+      0.280417,
+      0.324455,
+      0.375289,
+      0.428,
+      0.474515,
+      0.516681,
+      0.555139,
+      0.591171,
+      0.62572,
+      0.659503,
+      0.692956,
+      0.726304,
+      0.759638,
+      0.792971,
+      0.826304,
+      0.859638,
+      0.892971,
+      0.926304,
+      0.959641,
+      0.992986,
+      1.026356,
+      1.059756,
+      1.093248,
+      1.126765,
+      1.160559,
+      1.194092,
+      1.227629,
+      1.261179,
+      1.29482,
+      1.32881,
+      1.362898,
+      1.398109,
+      1.432194,
+      1.466173,
+      1.499795,
+      1.533355,
+      1.566958,
+      1.600793,
+      1.63506,
+      1.669879,
+      1.70545,
+      1.74163,
+      1.776488,
+      1.810921,
+      1.844785,
+      1.878382,
+      1.911802,
+      1.945158,
+      1.978491,
+      2.011824,
+      2.045158,
+      2.078491,
+      2.111824,
+      2.145158,
+      2.178491,
+      2.211824,
+      2.245158,
+      2.278491,
+      2.311831,
+      2.345218,
+      2.378765,
+      2.412694,
+      2.447417,
+      2.483512,
+      2.52183,
+      2.563256,
+      2.609182,
+      2.660539,
+      2.714948,
+      2.76545,
+      2.809946,
+      2.850318,
+      2.887562,
+      2.922838,
+      2.956988,
+      2.990596,
+      3.023992,
+      3.057334
+    ]
+  },
+  "armAnatomy": {
+    "method": "hinge-aligned upper arm, forearm pronation +/-85 degrees, wrist ellipse: flexion +/-60 degrees, sideways deviation +/-25 degrees",
+    "beforeUpperPlaneErrorDegrees": 0.12511904768194881,
+    "afterUpperPlaneErrorDegrees": 1.7302844014466245e-05,
+    "extraDepthMeters": 0.005238922595977784
+  },
+  "revision": "457ee25ae366",
+  "videoRebuild": {
+    "captureFps": 30,
+    "sourceKind": "Bukva",
+    "tracking": {
+      "hands": {
+        "Left": {
+          "active": true,
+          "activeCoverage": 1.0,
+          "missingActiveSeconds": 0.0
+        },
+        "Right": {
+          "active": false,
+          "activeCoverage": 0.0,
+          "missingActiveSeconds": 0.0
+        }
+      },
+      "flags": [],
+      "score": 1.0,
+      "scope": "Landmark visibility only; not sign correctness"
+    },
+    "linguisticReview": "not-reviewed",
+    "method": "Pretrained landmark tracking, constrained Blender retargeting, saved motion replay"
+  }
+}

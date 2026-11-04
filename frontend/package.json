@@ -1,0 +1,48 @@
+{
+  "name": "ai-mentor",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "prepare:local-ai": "node scripts/prepare-local-ai.mjs",
+    "prebuild": "node scripts/prepare-local-ai.mjs && node scripts/prepare-letter-worker.mjs",
+    "test:local-ai": "node scripts/check-local-ai.mjs",
+    "test:sign": "node scripts/check-sign-text.mjs",
+    "test:rsl": "node scripts/check-rsl-model.mjs",
+    "test:sign-expansion": "node scripts/check-sign-expansion.mjs",
+    "test:sign-motion": "node scripts/check-sign-motion.mjs",
+    "test:hand-workshop": "node scripts/check-hand-workshop.mjs",
+    "test:phrase-capture": "node scripts/check-phrase-capture.mjs",
+    "test:live-recognition": "node scripts/check-live-recognition.mjs",
+    "test:admin-analytics": "node scripts/check-admin-analytics.mjs",
+    "test:sign-captions": "node scripts/check-sign-captions.mjs",
+    "test:sign-activities": "node scripts/check-sign-activities.mjs",
+    "test:motion-cache": "node scripts/check-motion-cache.mjs",
+    "predev": "node scripts/prepare-letter-worker.mjs",
+    "test:avatar-model": "node scripts/check-avatar-model.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@mediapipe/tasks-vision": "1.2.0",
+    "lucide-react": "^1.48.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.4",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.186.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "prettier": "^3.9.9",
+    "rolldown": "1.2.16",
+    "typescript": "^5.5.4",
+    "vite": "^8.3.1"
+  }
+}

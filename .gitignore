@@ -1,0 +1,95 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+[Bb]in/
+[Oo]bj/
+*.dll
+*.pdb
+*.tsbuildinfo
+
+# Local environment and credentials (commit only the template)
+.env
+.env.*
+!.env.example
+local.config.json
+appsettings.Local.json
+appsettings.*.Local.json
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Local database, user data and backups
+App_Data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3-shm
+*.sqlite3-wal
+backups/
+*.bak
+
+# Tests, coverage and logs
+playwright-report/
+test-results/
+coverage/
+TestResults/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and operating system files
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Vercel local project link and downloaded cloud configuration
+.vercel/
+.vercel
+.env*
+!.env.example
+
+# Local research exports and fitted artifacts
+training-data/
+
+# Local talking-avatar source package and render intermediates
+art/lecture-portraits-v1/lecture_*/
+
+# Local avatar recording and render intermediates
+art/lecture-portraits-v2/render/
+
+# Downloaded local neural model (restored by prepare:local-ai)
+frontend/public/models/mentor-e5/
+art/local-ai-cache/
+
+# Reproducible local sign-training inputs and Python environment
+ml/rsl/data/
+ml/rsl/.venv/
+ml/krsl/data/
+
+# Keep Blender scripts and the reusable base; omit duplicate renders and research scratch files.
+art/**/*
+!art/**/
+!art/**/*.py
+!art/**/README.*
+!art/mira-blender-v2/Mira-base.blend
+
+# Editable hand rig requested alongside game exports.
+!art/hand-rig/Mira-Hand-Workshop.blend
+!art/sign-motion/mixamo-hand-calibration.json
+!art/sign-motion/mixamo-body-calibration.json

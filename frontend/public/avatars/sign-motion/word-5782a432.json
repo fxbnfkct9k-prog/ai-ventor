@@ -1,0 +1,396 @@
+{
+  "id": "word-5782a432",
+  "label": "три",
+  "url": "/avatars/sign-motion/word-5782a432.glb",
+  "duration": 2.533333333333333,
+  "source": "https://github.com/ai-forever/slovo",
+  "reference": "/research/rsl/words/5782a432-ef90-4cbc-b315-9995ad70acea.mp4",
+  "handCoverage": {
+    "Left": 1.0,
+    "Right": 1.0
+  },
+  "maxGapFrames": {
+    "Left": 0,
+    "Right": 0
+  },
+  "poseCoverage": 1.0,
+  "maxJointStepDegrees": 7.916983257535793,
+  "review": "experimental-unreviewed",
+  "method": "Constrained whole-finger chain fitting on Mixamo-calibrated joint axes, monotone captured palm trajectories, final coordinated elbow IK, workshop hand priors and anatomical-parameter finger curves; no translation training",
+  "motionVersion": 9,
+  "handMechanics": "workshop-parameter-curves-v1",
+  "legacyWristDriftMeters": 0.11722982482497649,
+  "timing": "whole-pose retiming at 240 degrees/second; no independent joint slowdown",
+  "peakStep": {
+    "bone": "mixamorig:RightForearmRoll0",
+    "frame": 14,
+    "angle": 7.917675667962903
+  },
+  "leadIn": 0.92470425249128,
+  "leadOut": 0.9086290808420483,
+  "maxHingeOffAxis": 1.4901161193847656e-08,
+  "meanFingerDirectionErrorDegrees": 11.876403930823736,
+  "sourceTimeline": [
+    [
+      0.0,
+      0
+    ],
+    [
+      0.033339,
+      0
+    ],
+    [
+      0.066794,
+      0
+    ],
+    [
+      0.100667,
+      0
+    ],
+    [
+      0.135598,
+      0
+    ],
+    [
+      0.172753,
+      0
+    ],
+    [
+      0.213849,
+      0
+    ],
+    [
+      0.261667,
+      0
+    ],
+    [
+      0.319925,
+      0
+    ],
+    [
+      0.393567,
+      0
+    ],
+    [
+      0.469806,
+      0
+    ],
+    [
+      0.533739,
+      0
+    ],
+    [
+      0.587228,
+      0
+    ],
+    [
+      0.632582,
+      0
+    ],
+    [
+      0.672895,
+      0
+    ],
+    [
+      0.710412,
+      0
+    ],
+    [
+      0.746164,
+      0
+    ],
+    [
+      0.781035,
+      0
+    ],
+    [
+      0.815749,
+      0
+    ],
+    [
+      0.850986,
+      0
+    ],
+    [
+      0.8876,
+      0
+    ],
+    [
+      0.925972,
+      0
+    ],
+    [
+      0.967049,
+      0.033333
+    ],
+    [
+      1.009801,
+      0.066667
+    ],
+    [
+      1.048268,
+      0.1
+    ],
+    [
+      1.085261,
+      0.133333
+    ],
+    [
+      1.120371,
+      0.166667
+    ],
+    [
+      1.154582,
+      0.2
+    ],
+    [
+      1.188203,
+      0.233333
+    ],
+    [
+      1.221612,
+      0.266667
+    ],
+    [
+      1.254945,
+      0.3
+    ],
+    [
+      1.288288,
+      0.333333
+    ],
+    [
+      1.321693,
+      0.366667
+    ],
+    [
+      1.355213,
+      0.4
+    ],
+    [
+      1.389061,
+      0.433333
+    ],
+    [
+      1.423309,
+      0.466667
+    ],
+    [
+      1.458618,
+      0.5
+    ],
+    [
+      1.494359,
+      0.533333
+    ],
+    [
+      1.533046,
+      0.566667
+    ],
+    [
+      1.569273,
+      0.6
+    ],
+    [
+      1.605292,
+      0.633333
+    ],
+    [
+      1.640974,
+      0.666667
+    ],
+    [
+      1.675599,
+      0.6667
+    ],
+    [
+      1.709782,
+      0.6667
+    ],
+    [
+      1.743497,
+      0.6667
+    ],
+    [
+      1.777018,
+      0.6667
+    ],
+    [
+      1.810411,
+      0.6667
+    ],
+    [
+      1.843794,
+      0.6667
+    ],
+    [
+      1.877315,
+      0.6667
+    ],
+    [
+      1.911309,
+      0.6667
+    ],
+    [
+      1.946385,
+      0.6667
+    ],
+    [
+      1.98359,
+      0.6667
+    ],
+    [
+      2.024295,
+      0.6667
+    ],
+    [
+      2.071231,
+      0.6667
+    ],
+    [
+      2.125875,
+      0.6667
+    ],
+    [
+      2.189738,
+      0.6667
+    ],
+    [
+      2.245765,
+      0.6667
+    ],
+    [
+      2.292416,
+      0.6667
+    ],
+    [
+      2.33352,
+      0.6667
+    ],
+    [
+      2.370815,
+      0.6667
+    ],
+    [
+      2.406016,
+      0.6667
+    ],
+    [
+      2.440215,
+      0.6667
+    ],
+    [
+      2.473903,
+      0.6667
+    ]
+  ],
+  "sourceWristFitErrorMeters": 3.182017282256875e-07,
+  "bodyClearance": {
+    "method": "evaluated torso/head/shirt front-surface clearance; paired-hand depth offset and elbow IK",
+    "beforeMaxMeters": 0.028858289122581482,
+    "afterMaxMeters": 0,
+    "maxOffsetMeters": 0.03750059337615968,
+    "failedFrames": [],
+    "refinementPasses": 0,
+    "sourceFrameTimes": [
+      0.0,
+      0.033339,
+      0.066779,
+      0.100564,
+      0.135207,
+      0.171603,
+      0.210916,
+      0.255167,
+      0.305515,
+      0.367624,
+      0.434773,
+      0.492121,
+      0.540939,
+      0.583327,
+      0.621376,
+      0.656885,
+      0.69107,
+      0.724662,
+      0.758038,
+      0.791371,
+      0.824705,
+      0.858038,
+      0.891371,
+      0.924705,
+      0.958038,
+      0.991371,
+      1.024705,
+      1.058038,
+      1.091371,
+      1.124705,
+      1.158038,
+      1.191371,
+      1.224705,
+      1.258038,
+      1.291371,
+      1.324705,
+      1.358038,
+      1.391371,
+      1.424705,
+      1.458038,
+      1.491371,
+      1.524705,
+      1.558038,
+      1.591371,
+      1.624705,
+      1.658038,
+      1.691371,
+      1.724705,
+      1.758038,
+      1.791371,
+      1.824711,
+      1.858092,
+      1.891647,
+      1.925666,
+      1.960665,
+      1.997467,
+      2.037095,
+      2.080831,
+      2.129871,
+      2.183711,
+      2.231859,
+      2.274398,
+      2.31325,
+      2.349443,
+      2.384118,
+      2.41796,
+      2.451443,
+      2.484805
+    ]
+  },
+  "armAnatomy": {
+    "method": "hinge-aligned upper arm, forearm pronation +/-85 degrees, wrist ellipse: flexion +/-60 degrees, sideways deviation +/-25 degrees",
+    "beforeUpperPlaneErrorDegrees": 0.055942891768097525,
+    "afterUpperPlaneErrorDegrees": 1.7302844014466245e-05,
+    "extraDepthMeters": 0
+  },
+  "revision": "521f2907a4f6",
+  "videoRebuild": {
+    "captureFps": 30,
+    "sourceKind": "Slovo",
+    "tracking": {
+      "hands": {
+        "Left": {
+          "active": false,
+          "activeCoverage": 0.0,
+          "missingActiveSeconds": 0.0
+        },
+        "Right": {
+          "active": true,
+          "activeCoverage": 1.0,
+          "missingActiveSeconds": 0.0
+        }
+      },
+      "flags": [],
+      "score": 1.0,
+      "scope": "Landmark visibility only; not sign correctness"
+    },
+    "linguisticReview": "not-reviewed",
+    "method": "Pretrained landmark tracking, constrained Blender retargeting, saved motion replay"
+  }
+}
